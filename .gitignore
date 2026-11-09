@@ -1,0 +1,13 @@
+# python
+.venv/
+*.egg-info/
+__pycache__/
+build/
+dist/
+
+# custom
+in/
+out/
+
+# editor
+.vscode/
